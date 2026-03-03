@@ -1,0 +1,8 @@
+<suite name="playwrightproject">
+	<test name="BaseTest">
+		<classes>
+			<class name="tests.FirstTest"></class>
+			<class name="tests.LoginTest"></class>
+		</classes>
+	</test>
+</suite>
