@@ -13,7 +13,7 @@ public class FirstTest extends BaseTest {
 	
 	@Test
 	public void verifyTitle() {
-
+		//this is sample updation of the project
 		page.navigate("https://google.com/ncr");
 		// Optional Handle Cookie popup
 		if (page.isVisible("button:has-text('Accept all')")) {
